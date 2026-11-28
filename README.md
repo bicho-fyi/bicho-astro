@@ -7,7 +7,7 @@
 
 Report browser errors and server request exceptions to [Bicho](https://bicho.fyi) from an Astro integration. Enable browser capture on static sites, server reporting on SSR sites, or both with separate projects and public keys.
 
-Supports Astro 6.x and 7.x. Requires Node 24+, matching `@bicho-fyi/javascript` 1.1.0, even if your Astro version supports an older Node release.
+Supports Astro 6.x and 7.x. Requires Node 24+, matching `@bicho-fyi/javascript`, even if your Astro version supports an older Node release.
 
 ## Install
 

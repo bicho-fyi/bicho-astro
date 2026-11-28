@@ -1,6 +1,6 @@
 {
   "name": "@bicho-fyi/astro",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Bicho browser capture and request error reporting for Astro",
   "keywords": ["astro", "astro-integration", "withastro", "tooling", "bicho", "error-tracking", "observability", "opentelemetry", "ssg", "ssr"],
   "type": "module",
@@ -25,7 +25,7 @@
     "test": "npm run build && node --test --test-concurrency=1 test/*.test.mjs && node test/matrix.mjs",
     "prepack": "npm run build"
   },
-  "dependencies": { "@bicho-fyi/javascript": "1.1.0" },
+  "dependencies": { "@bicho-fyi/javascript": "1.1.1" },
   "peerDependencies": { "astro": "^6.0.0 || ^7.0.0" },
   "devDependencies": { "astro": "7.4.7", "@astrojs/node": "11.1.11", "typescript": "7.0.2", "@types/node": "24.19.2", "puppeteer-core": "25.16.0" }
 }

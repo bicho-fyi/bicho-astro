@@ -136,7 +136,7 @@ test(`packed integration runs in Astro ${astroVersion} SSG and Node SSR with sep
   await file('package.json', JSON.stringify({ private: true, type: 'module', dependencies: { '@bicho-fyi/astro': `file:../${pack.filename}`, astro: astroVersion, '@astrojs/node': adapterVersion } }));
   await run('npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund'], fixture);
   const installed = JSON.parse(await readFile(join(fixture, 'node_modules/@bicho-fyi/javascript/package.json'), 'utf8'));
-  assert.equal(installed.version, '1.1.0');
+  assert.equal(installed.version, '1.1.1');
   assert.equal(await readFile(join(fixture, 'node_modules/@bicho-fyi/astro/LICENSE'), 'utf8'), await readFile(join(root, 'LICENSE'), 'utf8'));
   await file('typecheck.ts', `import bicho, { type BichoOptions } from '@bicho-fyi/astro';
 import { reportError, type ServerOptions } from '@bicho-fyi/astro/server';

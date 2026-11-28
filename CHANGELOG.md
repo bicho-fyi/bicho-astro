@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-11-28)
+
+- Update the JavaScript SDK to 1.1.1 so long V8 error messages keep the failing stack frame.
+
 ## 1.1.0 (2026-11-06)
 
 - Widen the Astro peer dependency to `^6.0.0 || ^7.0.0` after packed-package SSG, browser and Node SSR checks on Astro 7.0.0, 7.1.0, 7.2.0 and 7.3.1.

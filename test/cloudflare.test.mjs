@@ -84,7 +84,7 @@ for (const [astro, adapter, wrangler] of [['7.4.0', '14.4.0', '4.125.0'], ['6.4.
     for (const name of ['astro', '@astrojs/cloudflare', 'wrangler', 'workerd', '@bicho-fyi/javascript']) versions[name] = JSON.parse(await readFile(join(fixture, 'node_modules', name, 'package.json'), 'utf8')).version;
     t.diagnostic(JSON.stringify(versions));
     await file(fixture, 'versions.json', JSON.stringify(versions, null, 2));
-    assert.equal(versions['@bicho-fyi/javascript'], '1.1.0');
+    assert.equal(versions['@bicho-fyi/javascript'], '1.1.1');
     await file(fixture, 'wrangler.json', JSON.stringify({ name: 'bicho-local-test', compatibility_date: '2026-10-19', compatibility_flags: ['nodejs_compat'], kv_namespaces: [{ binding: 'SESSION', id: 'local-session', remote: false }] }));
     await file(fixture, 'src/pages/index.astro', '<html><head><title>Workerd</title></head><body>local workerd</body></html>');
     await file(fixture, 'src/pages/runtime.ts', 'export function GET() { return Response.json({ workerd: typeof WebSocketPair === "function" }); }');
